@@ -5,7 +5,7 @@ from cabin.models import Cabin
 
 
 # Display all Cabin's
-class ShowCabin(ListView):
+class ListCabin(ListView):
     model = Cabin
     template_name = "cabin/list_cabin.html"
     context_object_name = "cabins"

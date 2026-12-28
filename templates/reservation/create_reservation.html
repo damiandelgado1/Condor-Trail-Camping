@@ -3,14 +3,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Reservar Cabaña </title>
 
-
-{% block content %}
+<h1> Reservar Cabaña </h1>
 
 <form method="POST" class="reservation-cabin">
-
-        <h3> Hacer una Reserva en la Cabaña {{ cabin.number }} </h3>
-
         {% csrf_token %}
 
         <div>
@@ -50,7 +47,5 @@
         </div>
         <br>
 
-        <button type="submit" class="action-reservation"> Hacer Reserva </button>
+        <button type="submit" class="action-reservation"> Reservar Cabaña </button>
 </form>
-
-{% endblock %}

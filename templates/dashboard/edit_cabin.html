@@ -3,19 +3,35 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
-
+<title> Informacion de la Cabaña Nro. {{ cabin.number }} </title>
 
 <nav>
     <a href="{% url 'home' %}" class="return-dashboard"> Volver a la Lista de Cabañas </a>
 </nav>
 
-<article class="cabin-edit">
-    <h3 class="number-cabin"> CABAÑA {{ cabin.number }} </h3>
-    <p> {{ cabin.description }} </p>
-    <p> Nro. de Habitaciones: {{ cabin.rooms }} </p>
-    <p> Baños: {{ cabin.bathrooms }} </p>
-    <p> Estado: {{ cabin.availability }} </p>
-    <p> Precio: {{ cabin.price }} </p>
-    
-    <button class="cabin-delete"> <a href="{% url 'cabin:delete_cabin' cabin.pk %}"> Eliminar Cabaña </a> </button> <br>
-</article>
+<main>
+    <h1 class="number-cabin"> Cabaña Nro. {{ cabin.number }} </h1>
+
+    <article class="cabin-edit">
+        <section>
+            <h2> Informacion de la Cabaña </h2>
+            <p> {{ cabin.description }} </p>
+        </section>
+
+        <section>
+            <h2> Especificaciones de la Cabaña </h2>
+            <p> Nro. de Habitaciones: {{ cabin.rooms }} </p>
+            <p> Baños: {{ cabin.bathrooms }} </p>
+            <p> Comedor: {{ cabin.dining_room }} </p>
+            <p> Cocina: {{ cabin.kitchen }} </p>
+        </section>
+        
+        <section>
+            <h2> Estado de la Cabaña </h2>
+            <p> Estado: {{ cabin.availability }} </p>
+            <p> Precio: {{ cabin.price }} </p>
+        </section>
+        
+        <a href="{% url 'cabin:delete_cabin' cabin.pk %}" class="cabin-delete"> Eliminar Cabaña </a>
+    </article>
+</main>

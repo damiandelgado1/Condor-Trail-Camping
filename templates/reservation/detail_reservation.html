@@ -3,15 +3,28 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Reserva en la Cabaña Nro. {{ reservation.cabin.number }} </title>
 
+<h1 class="number-cabin"> Reserva de la Cabaña Nro. {{ reservation.cabin.number }} </h1>
 
-<article class="detail-reservation">
-    <h3 class="number-cabin"> CABAÑA Nro. {{ cabin.number }} </h3>
-    <p> Cliente que hizo la Reserva: {{ reservation.client.name }} </p>
-    <p> Nro. de Personas que Ingresan: {{ reservation.persons }} </p>
-    <p> Fecha de Entrada: {{ reservation.entrance }} </p>
-    <p> Fecha de Salida: {{ reservation.exit }} </p>
+<main class="detail-reservation">
+    <article>
+        <section>
+            <h2> Informacion de la Reserva </h2>
+            <p> Cliente que hizo la Reserva: {{ reservation.client }} </p>
+            <p> Cabaña reservada: {{ reservation.cabin.number }} </p>
+        </section>
 
-    <button class="reservation-cancel"> <a href="{% url 'reservation:cancel_reservation' reservation.pk %}"> Cancelar Reserva </a> </button>
-    <button class="return-reservation"> <a href="{% url 'reservation:list_reservation' %}"> Volver a la Lista de Reservas </a> </button>
-</article>
+        <section>
+            <h2> Especificaciones de la Reserva </h2>
+            <p> Nro. de Personas que Ingresan: {{ reservation.persons }} </p>
+            <p> Fecha de Entrada: {{ reservation.entrance }} </p>
+            <p> Fecha de Salida: {{ reservation.exit }} </p>
+        </section>
+    </article>
+</main>
+
+<nav>
+    <a href="{% url 'reservation:cancel_reservation' reservation.pk %}" class="reservation-cancel"> Cancelar Reserva </a>
+    <a href="{% url 'reservation:list_reservation' %}" class="return-reservation"> Volver a la Lista de Reservas </a>
+</nav>

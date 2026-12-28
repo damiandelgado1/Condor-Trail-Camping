@@ -1,9 +1,10 @@
 {% load static %}
+<meta name="description" content="Conoce quien es el Camping Sendero del Condor, porque se creo y los servicios que ofrece">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
-
+<title> Sobre Nosotros </title>
 
 {% block content %}
 
@@ -11,47 +12,40 @@
         <a href="{% url 'home' %}" class="return"> Volver al Inicio </a>
     </nav>
 
-    <div class="about-camping">
+    <h1 class="camping-about"> Sobre el Camping </h1>
+    
+    <main class="about-camping">
+        <section>
+            <article>
+                <p> Sendero del Condor es un Camping natural enclavado entre un denso Bosque de Pinos, Grandes Montañas y las orillas de un Lago de Aguas cristalina </p>
+            </article>
 
-        <h1 class="camping-about"> Sobre el Camping </h1>
-        <img src=""></img>
-        <p> Sendero del Condor es un Camping natural enclavado entre un <br>
-            denso Bosque de Pinos, Grandes Montañas y las orillas de un Lago <br>
-            de Aguas cristalina
-            <br>
-            <br>
-    
-            Un lugar pensado para quienes buscan Despejarse y Desconectar <br>
-            del dia a dia y entrar en la Naturaleza para admirar el paisaje
-            <br>
-            <br>
-    
-            Aqui el Tiempo se pasa diferente, las Mañanas huelen a Pino, las <br>
-            tardes invitan a refrescarse y navegar por el Agua y las Noches <br>
-            estan llenas de Estrellas
-        </p>
-        <br>
-    
+            <article>
+                <p> Un lugar pensado para quienes buscan Despejarse y Desconectar del dia a dia y entrar en la Naturaleza para admirar el paisaje </p>
+            </article>
+
+            <article>
+                <p> Aqui el Tiempo se pasa diferente, las Mañanas huelen a Pino, las tardes invitan a refrescarse y navegar por el Agua y las Noches estan llenas de Estrellas </p>
+            </article>
+        </section>
+
         <h2> Servicios Disponibles </h2>
-        <h3> Acceso al Lago </h3>
-        <p> Disfruta del Lago en toda su extension, mojandote en sus Aguas <br>
-            limpias y frescas en las Zonas Habilitadas para ello, rodeado de <br>
-            Montañas y bosque en cada direccion
-        </p>
-    
-        <h3> Kayak </h3>
-        <p> Recorre el Lago a tu propio ritmo con el Servicio de Kayak, disponemos <br>
-            de enbarcaciones para uno o 2 personas, ideales para quienes buscan <br>
-            descubrir lo que tiene el Lago
-        </p>
-    
-        <h3> Conexion a Internet </h3>
-        <p> Sabemos que la desconexion Total no es una Opcion, por eso contamos <br> 
-            con Conexion Wi-Fi disponible en los lugares mas comunes del Camping, <br>
-            para estar conectado cuando lo necesites sin interferir con tu experiencia <br>
-            en la Naturaleza
-        </p>
-    </div>
+
+        <section>
+            <article>
+                <h3> Acceso al Lago </h3>
+                <p> Disfruta del Lago en toda su extension, mojandote en sus Aguas limpias y frescas en las Zonas Habilitadas para ello, rodeado de Montañas y bosque en cada direccion </p>
+            </article>
+            <article>
+                <h3> Kayak </h3>
+                <p> Recorre el Lago a tu propio ritmo con el Servicio de Kayak, disponemos de embarcaciones para uno o 2 personas, ideales para quienes buscan descubrir lo que tiene el Lago </p>
+            </article>
+            <article>
+                <h3> Conexion a Internet </h3>
+                <p> Sabemos que la desconexion Total no es una Opcion, por eso contamos con Conexion Wi-Fi disponible en los lugares mas comunes del Camping, para estar conectado cuando lo necesites sin interferir con tu experiencia en la Naturaleza </p>
+            </article>
+        </section>
+    </main>
 
     <footer class="camping-contact">
         <h2> Contacto </h2>

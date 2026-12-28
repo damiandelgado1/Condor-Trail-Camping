@@ -1,4 +1,4 @@
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib.auth.decorators import login_required
 from django.contrib import messages
 from .forms import MakeReservation
@@ -72,13 +72,14 @@ def create_reservation(request):
 
 # Cancel a Reservation
 @login_required
-def cancel_reservation(request, id):
+def cancel_reservation(request, pk):
+    form = get_object_or_404(Reservation, pk=pk)
+    
     if request.method == "POST":
-        form = Reservation.objects.get(pk=id)
         form.delete()
 
         messages.info(request, "Reserva cancelada")
-        return redirect("home")
+        return redirect("reservation:list_reservation")
     
     else:
-        return render("home/home.html")
+        return render(request, "reservation/cancel_reservation.html")

@@ -3,12 +3,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Registrarse </title>
 
-
-<h3> Registrarse </h3>
+<h1> Registrarse </h1>
 
 <form method="POST" class="register-site">
-
         {% csrf_token %}
         <div>
                 <label for="form.first_name.id_for_label"> Nombre </label> <br>
@@ -52,7 +51,6 @@
                 <br>
         </div>
         <br>
-
+        
         <button type="submit" class="login-action"> Registrarse </button>
-
 </form>

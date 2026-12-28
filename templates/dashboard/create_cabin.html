@@ -3,9 +3,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Crear Cabaña </title>
 
-
-<h3> Crear Cabaña en Arriendo </h3>
+<h1> Crear Cabaña </h1>
 
 <form method="POST" class="create-cabin">
     {% csrf_token %}
@@ -57,5 +57,5 @@
     </div>
     <br>
 
-    <button type="submit" class="cabin-create"> Crear nueva Cabaña en Arriendo </button>
+    <button type="submit" class="cabin-create"> Crear Cabaña </button>
 </form>
