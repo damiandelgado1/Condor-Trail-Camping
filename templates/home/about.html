@@ -8,8 +8,8 @@
 
 {% block content %}
 
-    <nav>
-        <a href="{% url 'home' %}" class="return"> Volver al Inicio </a>
+    <nav class="back-home">
+        <a href="{% url 'home' %}" class="back"> Volver al Inicio </a>
     </nav>
 
     <h1 class="camping-about"> Sobre el Camping </h1>
@@ -28,27 +28,29 @@
                 <p> Aqui el Tiempo se pasa diferente, las Mañanas huelen a Pino, las tardes invitan a refrescarse y navegar por el Agua y las Noches estan llenas de Estrellas </p>
             </article>
         </section>
+        <br>
 
-        <h2> Servicios Disponibles </h2>
+        <h2 class="camping-service"> Servicios Disponibles </h2>
 
         <section>
             <article>
-                <h3> Acceso al Lago </h3>
+                <h3 class="service-name"> Acceso al Lago </h3>
                 <p> Disfruta del Lago en toda su extension, mojandote en sus Aguas limpias y frescas en las Zonas Habilitadas para ello, rodeado de Montañas y bosque en cada direccion </p>
             </article>
             <article>
-                <h3> Kayak </h3>
+                <h3 class="service-name"> Kayak </h3>
                 <p> Recorre el Lago a tu propio ritmo con el Servicio de Kayak, disponemos de embarcaciones para uno o 2 personas, ideales para quienes buscan descubrir lo que tiene el Lago </p>
             </article>
             <article>
-                <h3> Conexion a Internet </h3>
+                <h3 class="service-name"> Conexion a Internet </h3>
                 <p> Sabemos que la desconexion Total no es una Opcion, por eso contamos con Conexion Wi-Fi disponible en los lugares mas comunes del Camping, para estar conectado cuando lo necesites sin interferir con tu experiencia en la Naturaleza </p>
             </article>
         </section>
     </main>
+    <br>
 
-    <footer class="camping-contact">
-        <h2> Contacto </h2>
+    <footer class="contact">
+        <h2 class="camping-contact"> Contacto </h2>
         <p> Telefono: +56 9 6271 3845 </p>
         <p> Email: contacto@senderodelcondor.com </p>
     </footer>

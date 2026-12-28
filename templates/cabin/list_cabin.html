@@ -6,23 +6,21 @@
 
 {% block cabin %}
 
-    <section class="cabins-availability">
+    <h2 class="cabins-availability"> Cabañas Disponibles </h2>
+    
+    <section class="cabins">
 
-        <h2> Cabañas Disponibles </h2>
+        {% for cabin in cabins %}
 
-        <div class="cabins">
+            <article class="cabin">
+                <h3 class="number-cabin"> Cabaña Nro. {{ cabin.number }} </h3>
+                <p> Disponibilidad: {{ cabin.availability }} </p>
+                <p> Precio: {{ cabin.price }} </p>
+                <a href="{% url 'cabin:cabin_detail' cabin.pk %}" class="detail-cabin"> Ver Mas </a>
+            </article>
 
-            {% for cabin in cabins %}
+        {% endfor %}
 
-                <article class="cabin">
-                    <h3> Cabaña Nro. {{ cabin.number }} </h3>
-                    <p> Disponibilidad: {{ cabin.availability }} </p>
-                    <p> Precio: {{ cabin.price }} </p>
-                    <a href="{% url 'cabin:cabin_detail' cabin.pk %}" class="cabin-action"> Ver Mas </a>
-                </article>
-
-            {% endfor %}
-        </div>
     </section>
 
 {% endblock %}

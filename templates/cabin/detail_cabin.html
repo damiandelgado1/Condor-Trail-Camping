@@ -5,33 +5,34 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Cabaña Nro. {{ cabin.number }} </title>
 
-<h1 class="number-cabin"> Cabaña Nro. {{ cabin.number }} </h1>
+<h1 class="cabin-number"> Cabaña Nro. {{ cabin.number }} </h1>
 
-<main>
-    <article class="detail-cabin">    
+<main class="cabin-information">
+    <article>    
         <section>
             <h2> Informacion de la Cabaña </h2>
-            <p class="specification-cabin"> {{ cabin.description }} </p>
+            <p> {{ cabin.description }} </p>
         </section>
     
         <section>
             <h2> Especificaciones </h2>
-            <p class="specification-cabin"> Habitaciones: {{ cabin.rooms }} </p>
-            <p class="specification-cabin"> Baños: {{ cabin.bathrooms }} </p>
-            <p class="specification-cabin"> Comedor: {{ cabin.dining_room }} </p>
-            <p class="specification-cabin"> Cocina: {{ cabin.kitchen }} </p>
-            <p class="specification-cabin"> Disponibilidad: {{ cabin.availability }} </p>
-            <p class="specification-cabin"> Precio: {{ cabin.price }} </p>
+            <p> Habitaciones: {{ cabin.rooms }} </p>
+            <p> Baños: {{ cabin.bathrooms }} </p>
+            <p> Comedor: {{ cabin.dining_room }} </p>
+            <p> Cocina: {{ cabin.kitchen }} </p>
+            <p> Disponibilidad: {{ cabin.availability }} </p>
+            <p> Precio: {{ cabin.price }} </p>
         </section>
     
-        {% if user.is_authenticated and not user.is_staff %}
-            <a href="{% url 'reservation:create_reservation' %}" class="reservation-action"> Reservar Cabaña </a> <br>
-        {% else %}
-            <p> Inicia Sesion para Reservar la Cabaña </p>
-        {% endif %}
     </article>
 </main>
 
-<nav>
-    <a href="{% url 'home' %}"> Volver a la Lista de Cabañas </a>
+<nav class="reservation-action">
+    {% if user.is_authenticated and not user.is_staff %}
+        <a href="{% url 'reservation:create_reservation' %}" class="reservation-create"> Reservar Cabaña </a> <br>
+    {% else %}
+        <p class="request-login"> Inicia Sesion para Reservar la Cabaña </p>
+    {% endif %}
+
+    <a href="{% url 'home' %}" class="back-site"> Volver a la Lista de Cabañas </a>
 </nav>

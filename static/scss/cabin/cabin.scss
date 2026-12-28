@@ -1,50 +1,93 @@
 .cabins-availability {
-    position: relative;
-    bottom: 270px;
+    font-size: 24px;
+    margin: 0 auto;
+    margin-top: 75px;
 }
 
 .cabins {
+    align-items: center;
+    box-sizing: border-box;
     display: flex;
+    flex-direction: row;
     flex-wrap: wrap;
-    justify-content: center;
+    gap: 30px;
+    justify-content: flex-start;
+    margin: 30px auto 50px;
+    max-width: 1150px;
+    width: 100%;
+    padding: 20px;
 }
 
 .cabin {
     background-color: white;
     border-radius: 8px;
-    box-shadow: 0 2px 8px #343434;
-    margin: 20px;
-    padding: 10px;
-    height: 200px;
-    width: 350px;
+    box-shadow: 0 3px 6px #343434;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    max-width: 350px;
+    width: 100%;
+    height: 450px;
+    padding: 20px;
+    text-align: left;
 }
 
-.cabin > p {
-    margin-left: 15px;
-    text-align: left;
+.number-cabin {
+    text-align: center;
 }
 
 .detail-cabin {
-    margin: 50px;
-    margin-left: 575px;
+    align-self: center;
+    background-color: #966F33;
+    border-radius: 5px;
+    color: white;
+    font-size: 20px;
+    margin-top: auto;
+    padding: 10px;
+    text-decoration: none;
+}
+
+.cabin-number {
+    font-size: 28px;
+    margin: 30px;
+    text-align: center;
+}
+
+.cabin-information {
+    margin: 0 auto;
+    max-width: 450px;
+    width: 100%;
     text-align: left;
 }
 
-.detail-cabin > .number-cabin {
-    margin-left: 100px;
+.reservation-action {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 15px;
+    font-size: 20px;
+    margin: 0 auto;
+    max-width: 350px;
+    width: 100%;
 }
 
-.cabin-detail > a {
-    color: white;
-    text-decoration: none;
-}
-
-.action-cabin {
+.reservation-create {
     background-color: #966F33;
-    border: none;
     color: white;
-    padding: 15px;
-    text-decoration: none;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.request-login {
+    font-size: 20px;
+}
+
+.back-site {
+    background-color: #966F33;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
 }
 
 .cabin-create {

@@ -13,11 +13,11 @@
 </head>
 <body>
     <!-- Name of site and navegation menu for See different Options -->
-    <header>
+    <header class="header-site">
         {% include '_includes/header.html' %}
         
         <!-- Navegation bar for login client in the site or logout -->
-        <nav class="navegation-site">
+        <nav class="links-navegation">
             {% if user.is_authenticated and not user.is_staff %}
                 <a href="{% url 'client:logout_client' %}" class="link-navegation"> Cerrar Sesion </a>
                 <a href="{% url 'reservation:list_reservation' %}" class="link-navegation"> Mis Reservas </a>
@@ -38,6 +38,7 @@
         {% else %}
             <!-- Show data about Camping and all Cabin availability -->
             {% block content %} {% endblock %}
+            
             <section>
                 {% include 'cabin/list_cabin.html' %}
             </section>
@@ -46,7 +47,7 @@
         
     <!-- Contact form for contact to Site -->
     <hr class="footer-site">
-    <footer class="contact-camping">
+    <footer>
         {% include 'home/form.html' %}
         {% include '_includes/footer.html' %}
     </footer>

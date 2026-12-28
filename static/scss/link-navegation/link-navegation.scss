@@ -1,19 +1,21 @@
-.link-navegation {
-    color: black;
-    margin-left: 10px;
-    margin-right: 10px;
-    padding: 10px;
-    position: relative;
-    z-index: 999;  
-    left: 500px;
-    bottom: 50px;
-    text-decoration: none;
+.header-site {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
 }
 
-.link-navegation:hover {
-    background-color: #ACACAC;
-    border-radius: 4px;
-    margin-left: 10px;
-    margin-right: 10px;
-    padding: 10px;
+.links-navegation {
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    font-size: 24px;
+    gap: 30px;
+    justify-content: flex-end;
+    margin: 20px;
+}
+
+.link-navegation {
+    color: black;
+    text-decoration: none;
 }
