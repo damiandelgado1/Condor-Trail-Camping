@@ -5,52 +5,52 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Registrarse </title>
 
-<h1> Registrarse </h1>
+<h1 class="register-camping"> Registrarse </h1>
 
 <form method="POST" class="register-site">
         {% csrf_token %}
-        <div>
+        <div class="site-register">
                 <label for="form.first_name.id_for_label"> Nombre </label> <br>
                 {{ form.first_name }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-register">
                 <label for="form.last_name.id_for_label"> Apellido </label> <br>
                 {{ form.last_name }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-register">
                 <label for="form.username.id_for_label"> Nombre de Usuario </label> <br>
                 {{ form.username }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-register">
                 <label for="form.email.id_for_label"> Email </label> <br>
                 {{ form.email }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-register">
                 <label for="form.is_owner.id_for_label"> ¿Es propietario? </label> <br>
                 {{ form.is_owner }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-register">
                 <label for="form.password1.id_for_label"> Password </label> <br>
                 {{ form.password1 }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-register">
                 <label for="form.password2.id_for_label"> Repita la Password </label> <br>
                 {{ form.password2 }}
                 <br>
         </div>
         <br>
         
-        <button type="submit" class="login-action"> Registrarse </button>
+        <button type="submit" class="register"> Registrarse </button>
 </form>

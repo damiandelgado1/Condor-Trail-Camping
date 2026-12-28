@@ -5,28 +5,28 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Iniciar Sesion </title>
 
-<h1> Iniciar Sesion </h1>
+<h1 class="login-camping"> Iniciar Sesion </h1>
 
 <form method="POST" class="login-site">
         {% csrf_token %}
-        <div>
+        <div class="site-login">
                 <label for="form.username.id_for_label"> Nombre </label> <br>
                 {{ form.username }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-login">
                 <label for="form.email.id_for_label"> Email </label> <br>
                 {{ form.email }}
                 <br>
         </div>
 
-        <div>
+        <div class="site-login">
                 <label for="form.password.id_for_label"> Password </label> <br>
                 {{ form.password }}
                 <br>
         </div>
         <br>
 
-        <button type="submit" class="login-action"> Iniciar Sesion </button>
+        <button type="submit" class="login"> Iniciar Sesion </button>
 </form>

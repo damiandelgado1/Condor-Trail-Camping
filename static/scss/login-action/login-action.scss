@@ -1,20 +1,63 @@
+.register-camping {
+    font-size: 28px;
+    margin: 30px auto;
+    text-align: center;
+}
+
 .register-site {
-    margin-left: 650px;
+    margin: 0 auto;
+    max-width: 225px;
+    width: 100%;
+    padding: 20px;
     text-align: left;
 }
 
-.login-site {
-    margin-left: 650px;
-    text-align: left;
+.site-register {
+    font-size: 20px;
 }
 
-.login-action {
+.register {
     background-color: #966F33;
     border-radius: 4px;
     border: none;
     color: white;
-    font-size: 15px;
-    margin: 20px;
-    padding: 8px;
-    text-decoration: none;
+    display: flex;
+    font-family: "Ancizar Serif";
+    font-size: 20px;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    padding: 10px;
+}
+
+.login-camping {
+    font-size: 28px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.login-site {
+    margin: 0 auto;
+    max-width: 225px;
+    width: 100%;
+    padding: 20px;
+    text-align: left;
+}
+
+.login-site {
+    font-size: 20px;
+}
+
+.login {
+    background-color: #966F33;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    display: flex;
+    font-family: "Ancizar Serif";
+    font-size: 20px;
+    justify-content: center;
+    margin: 0 auto;
+    margin-bottom: 100px;
+    padding: 10px;
 }
