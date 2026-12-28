@@ -5,26 +5,31 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Reserva en la Cabaña Nro. {{ reservation.cabin.number }} </title>
 
-<h1 class="number-cabin"> Reserva de la Cabaña Nro. {{ reservation.cabin.number }} </h1>
+<header>
+    <nav>
+        <a href="{% url 'reservation:list_reservation' %}" class="home-back"> Volver a la Lista de Reservas </a>
+    </nav>
+
+    <h1 class="number-cabin"> Reserva de la Cabaña Nro. {{ reservation.cabin.number }} </h1>
+</header>
 
 <main class="detail-reservation">
     <article>
         <section>
-            <h2> Informacion de la Reserva </h2>
+            <h2 class="reservation-specification"> Informacion de la Reserva </h2>
             <p> Cliente que hizo la Reserva: {{ reservation.client }} </p>
             <p> Cabaña reservada: {{ reservation.cabin.number }} </p>
         </section>
 
         <section>
-            <h2> Especificaciones de la Reserva </h2>
+            <h2 class="reservation-specification"> Especificaciones de la Reserva </h2>
             <p> Nro. de Personas que Ingresan: {{ reservation.persons }} </p>
             <p> Fecha de Entrada: {{ reservation.entrance }} </p>
             <p> Fecha de Salida: {{ reservation.exit }} </p>
         </section>
     </article>
+    
+    <nav class="manage-reservation">
+        <a href="{% url 'reservation:cancel_reservation' reservation.pk %}" class="reservation-cancel"> Cancelar Reserva </a>
+    </nav>
 </main>
-
-<nav>
-    <a href="{% url 'reservation:cancel_reservation' reservation.pk %}" class="reservation-cancel"> Cancelar Reserva </a>
-    <a href="{% url 'reservation:list_reservation' %}" class="return-reservation"> Volver a la Lista de Reservas </a>
-</nav>

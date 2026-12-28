@@ -13,7 +13,7 @@ class Cabin(models.Model):
     price = models.DecimalField(max_digits=4, decimal_places=2)
 
     def __str__(self):
-        return f"Nueva Cabaña disponible: Nro - {self.number}, Habitaciones - {self.rooms}, Disponibilidad - {self.availability}"
+        return f"Cabaña Nro. {self.number}"
 
     class Meta:
         verbose_name = "cabin"

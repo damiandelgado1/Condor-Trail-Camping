@@ -7,28 +7,26 @@
 
 {% block reservation %}
 
-    <nav>
-        <a href="{% url 'home' %}" class="return"> Volver al Inicio </a>
+    <nav class="back-home">
+        <a href="{% url 'home' %}" class="back"> Volver al Inicio </a>
     </nav>
 
     <h1 class="reservation-created"> Reservas Creadas </h1>
 
-    <main>
-        <section class="reservations">
+    <section class="reservations">
+        
+        {% for reservation in reservations %}
+
+            <article class="reservation">
+                <h2 class="reservation-information"> Reserva: Cabaña {{ reservation.cabin.number }} </h2>
+                <p class="reservation-information"> Cliente que hizo la Reserva: {{ reservation.client }} </p>
+                <p class="reservation-information"> Entrada: {{ reservation.entrance }} </p>
+                <p class="reservation-information"> Salida: {{ reservation.exit }} </p>
+                <a href="{% url 'reservation:detail_reservation' reservation.pk %}" class="reservation-detail"> Ver Mas </a>
+            </article>
             
-            {% for reservation in reservations %}
-                
-                <article class="reservation">
-                    <h2 class="cabin-number"> Reserva: Cabaña {{ reservation.cabin.number }} </h2>
-                    <p> Cliente que hizo la Reserva: {{ reservation.client }} </p>
-                    <p> Entrada: {{ reservation.entrance }} </p>
-                    <p> Salida: {{ reservation.exit }} </p>
-                    <a href="{% url 'reservation:detail_reservation' reservation.pk %}" class="reservation-detail"> Ver Mas </a>
-                </article>
-    
-            {% endfor %}
-    
-        </section>
-    </main>
+        {% endfor %}
+        
+    </section>
 
 {% endblock %}

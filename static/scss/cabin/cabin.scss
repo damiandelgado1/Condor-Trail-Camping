@@ -65,17 +65,19 @@
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
-    gap: 15px;
     font-size: 20px;
     margin: 0 auto;
-    max-width: 350px;
+    margin-bottom: 100px;
+    max-width: 255px;
     width: 100%;
 }
 
 .reservation-create {
     background-color: #966F33;
+    border-radius: 4px;
     color: white;
     font-size: 20px;
+    margin-top: 30px;
     padding: 10px;
 }
 
@@ -85,9 +87,11 @@
 
 .back-site {
     background-color: #966F33;
+    border-radius: 4px;
     color: white;
     font-size: 20px;
     padding: 10px;
+    text-decoration: none;
 }
 
 .cabin-create {

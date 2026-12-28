@@ -1,127 +1,136 @@
+.create-reservation {
+    font-size: 28px;
+    margin: 30px;
+    text-align: center;
+}
+
+.create {
+    margin: 0 auto;
+    max-width: 180px;
+    width: 100%;
+    text-align: left;
+}
+
+.reservation-create {
+    background-color: #966F33;
+    border-radius: 4px;
+    border: none;
+    color: white;
+    display: flex;
+    font-family: "Ancizar Serif";
+    font-size: 20px;
+    justify-content: center;
+    margin: 0 auto;
+    text-decoration: none;
+}
+
 .reservation-created {
-    margin: 50px;
+    font-size: 28px;
+    text-align: center;
+}
+
+.reservations {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    margin: 0 auto;
+    max-width: 750px;
+    width: 100%;
+    padding: 20px;
 }
 
 .reservation {
     background-color: white;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px #343434;
-    margin: 20px;
-    margin-left: 450px;
-    padding: 10px;
-    height: 240px;
-    width: 550px;
-}
-
-.cabin-number {
-    margin-left: 350px;
+    border-radius: 4px;
+    color: black;
+    max-height: 650px;
+    height: 100%;
+    padding: 20px;
     text-align: left;
 }
 
-.reservation > p {
-    margin-left: 350px;
+.reservation-information {
+    margin-left: 320px;
+}
+
+.number-cabin {
+    margin: 30px;
+}
+
+.detail-reservation {
+    margin: 0 auto;
+    max-width: 400px;
+    width: 100%;
     text-align: left;
+}
+
+.reservation-specifiction {
+    font-size: 24px;
 }
 
 .reservation-detail {
     background-color: #966F33;
     border-radius: 4px;
     border: none;
+    color: white;
+    display: flex;
     font-size: 18px;
-    margin: 20px;
+    justify-content: flex-end;
+    max-width: 82px;
+    margin-left: auto;
     padding: 10px;
-    position: relative;
-    left: 220px;
-}
-
-.reservation-detail > a {
-    color: white;
     text-decoration: none;
 }
 
-.detail-reservation {
-    margin: 50px;
-    margin-left: 550px;
-    text-align: left;
+.manage-reservation {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
 }
 
-.reservation-cabin {
-    margin: 50px;
-    margin-left: 575px;
-    text-align: left;
-}
-
-.reservation-action {
-    background-color: #966F33;
-    border-radius: 4px;
-    border: none;
-    font-size: 15px;
-    padding: 10px;
-    position: relative;
-    left: 20px;
-    top: 20px;
-}
-
-.reservation-action > a {
-    color: white;
+.home-back {
+    display: flex;
+    color: black;
+    font-size: 20px;
+    justify-content: flex-start;
+    margin: 30px;
     text-decoration: none;
-}
-
-.action-reservation {
-    background-color: #966F33;
-    border-radius: 4px;
-    border: none;
-    color: white;
-    font-size: 15px;
-    padding: 10px;
-    position: relative;
-    left: 20px;
-    top: 20px;
 }
 
 .reservation-cancel {
     background-color: #966F33;
     border-radius: 4px;
     border: none;
-    font-size: 15px;
-    padding: 10px;
-    position: relative;
-    left: 10px;
-    top: 30px;
-}
-
-.reservation-cancel > a {
     color: white;
+    font-family: "Ancizar Serif";
+    font-size: 20px;
+    padding: 10px;
     text-decoration: none;
 }
 
-.return-reservation {
+.cancel-reservation {
+    font-size: 28px;
+    margin: 30px;
+    text-align: center;
+}
+
+.reservation-delete {
+    margin: 0 auto;
+    max-width: 180px;
+    width: 100%;
+    text-align: left;
+}
+
+.cancel {
     background-color: #966F33;
     border-radius: 4px;
     border: none;
-    font-size: 15px;
-    padding: 10px;
-    position: relative;
-    left: 20px;
-    top: 30px;
-}
-
-.return-reservation > a {
     color: white;
-    text-decoration: none;
-}
-
-.return-cabin {
-    background-color: #966F33;
-    border-radius: 4px;
-    border: none;
+    display: flex;
+    font-family: "Ancizar Serif";
+    font-size: 20px;
+    justify-content: center;
+    margin: 0 auto;
     padding: 10px;
-    position: relative;
-    left: 170px;
-    bottom: 16px;
-}
-
-.return-cabin > a {
-    color: white;
-    text-decoration: none;
 }

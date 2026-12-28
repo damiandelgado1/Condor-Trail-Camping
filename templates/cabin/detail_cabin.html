@@ -5,7 +5,13 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Cabaña Nro. {{ cabin.number }} </title>
 
-<h1 class="cabin-number"> Cabaña Nro. {{ cabin.number }} </h1>
+<header>
+    <nav>
+        <a href="{% url 'home' %}" class="home-back"> Volver a la Lista de Cabañas </a>
+    </nav>
+
+    <h1 class="cabin-number"> Cabaña Nro. {{ cabin.number }} </h1>
+</header>
 
 <main class="cabin-information">
     <article>
@@ -24,14 +30,12 @@
             <p> Precio: {{ cabin.price }} </p>
         </section>
     </article>
+    
+    <nav class="reservation-action">
+        {% if user.is_authenticated and not user.is_staff %}
+            <a href="{% url 'reservation:create_reservation' %}" class="reservation-create"> Reservar Cabaña </a> <br>
+        {% else %}
+            <p class="request-login"> Inicia Sesion para Reservar la Cabaña </p>
+        {% endif %}
+    </nav>
 </main>
-
-<nav class="reservation-action">
-    {% if user.is_authenticated and not user.is_staff %}
-        <a href="{% url 'reservation:create_reservation' %}" class="reservation-create"> Reservar Cabaña </a> <br>
-    {% else %}
-        <p class="request-login"> Inicia Sesion para Reservar la Cabaña </p>
-    {% endif %}
-
-    <a href="{% url 'home' %}" class="back-site"> Volver a la Lista de Cabañas </a>
-</nav>

@@ -5,9 +5,9 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Reservar Cabaña </title>
 
-<h1> Reservar Cabaña </h1>
+<h1 class="create-reservation"> Reservar Cabaña </h1>
 
-<form method="POST" class="reservation-cabin">
+<form method="POST" class="create">
         {% csrf_token %}
 
         <div>
@@ -15,13 +15,13 @@
                 {{ form.client }}
                 <br>
         </div>
-
+        
         <div>
                 <label for="form.cabin.id_for_label"> Cabaña </label> <br>
                 {{ form.cabin }}
                 <br>
         </div>
-
+        
         <div>
                 <label for="form.persons.id_for_label"> Nro. de Personas </label> <br>
                 {{ form.persons }}
@@ -47,5 +47,5 @@
         </div>
         <br>
 
-        <button type="submit" class="action-reservation"> Reservar Cabaña </button>
+        <button type="submit" class="reservation-create"> Reservar Cabaña </button>
 </form>

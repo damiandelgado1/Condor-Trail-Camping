@@ -5,9 +5,9 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Cancelar Reserva </title>
 
-<h1> ¿Quieres cancelar la Reserva de la Cabaña? </h1>
+<h1 class="cancel-reservation"> ¿Quieres cancelar la Reserva de la Cabaña? </h1>
 
-<form method="POST" class="reservation-cabin">
+<form method="POST" class="reservation-delete">
     {% csrf_token %}
-    <button type="submit" class="reservation-action"> Cancelar Reserva </button>
+    <button type="submit" class="cancel"> Cancelar Reserva </button>
 </form>

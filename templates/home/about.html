@@ -8,11 +8,13 @@
 
 {% block content %}
 
-    <nav class="back-home">
-        <a href="{% url 'home' %}" class="back"> Volver al Inicio </a>
-    </nav>
-
-    <h1 class="camping-about"> Sobre el Camping </h1>
+    <header>
+        <nav>
+            <a href="{% url 'home' %}" class="home-back"> Volver al Inicio </a>
+        </nav>
+        
+        <h1 class="camping-about"> Sobre el Camping </h1>
+    </header>
     
     <main class="about-camping">
         <section>
