@@ -5,21 +5,23 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Informacion de la Cabaña Nro. {{ cabin.number }} </title>
 
-<nav>
-    <a href="{% url 'home' %}" class="return-dashboard"> Volver a la Lista de Cabañas </a>
-</nav>
+<header>
+    <nav>
+        <a href="{% url 'home' %}" class="dashboard-back"> Volver a la Lista de Cabañas </a>
+    </nav>
 
-<main>
     <h1 class="cabin-number"> Cabaña Nro. {{ cabin.number }} </h1>
+</header>
 
-    <article class="cabin-edit">
+<main class="cabin-edit">
+    <article>
         <section>
-            <h2> Informacion de la Cabaña </h2>
+            <h2 class="specification-cabin"> Informacion de la Cabaña </h2>
             <p> {{ cabin.description }} </p>
         </section>
 
         <section>
-            <h2> Especificaciones de la Cabaña </h2>
+            <h2 class="specification-cabin"> Especificaciones de la Cabaña </h2>
             <p> Nro. de Habitaciones: {{ cabin.rooms }} </p>
             <p> Baños: {{ cabin.bathrooms }} </p>
             <p> Comedor: {{ cabin.dining_room }} </p>
@@ -27,11 +29,13 @@
         </section>
         
         <section>
-            <h2> Estado de la Cabaña </h2>
+            <h2 class="specification-cabin"> Estado de la Cabaña </h2>
             <p> Estado: {{ cabin.availability }} </p>
             <p> Precio: {{ cabin.price }} </p>
-        </section>
-        
-        <a href="{% url 'cabin:delete_cabin' cabin.pk %}" class="cabin-delete"> Eliminar Cabaña </a>
+        </section>    
     </article>
+
+    <nav class="cabin-manage">
+        <a href="{% url 'cabin:delete_cabin' cabin.pk %}" class="cabin-remove"> Eliminar Cabaña </a>
+    </nav>
 </main>

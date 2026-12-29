@@ -6,26 +6,28 @@
 
 {% block cabin %}
 
-    <a href="{% url 'cabin:create_cabin' %}" class="cabin-create"> Crear Cabaña </a>
+    <nav>
+        <a href="{% url 'cabin:create_cabin' %}" class="cabin-new"> Crear Cabaña </a>
+    </nav>
 
-    <h2> Cabañas Disponibles </h2>
+    <main class="availabilities-cabins">
+        <h2 class="availability-cabins"> Cabañas Disponibles </h2>
 
-    <main>
-        <section class="cabin-management">
-    
+        <section class="management-cabin">
+            
             {% for cabin in cabins %}
-    
-                <article class="cabin-manage">
-                    <h3> Cabaña Nro. {{ cabin.number }} </h3>
-                    <p> {{ cabin.preview }} </p>
-                    <p> Estado de Disponibilidad: {{ cabin.availability }} </p>
-                    <p> Precio: {{ cabin.price }} </p>
-    
-                    <a href="{% url 'cabin:cabin_edit' cabin.pk %}" class="edit-cabin"> Ver Detalles </a>
+
+                <article class="manage-cabin">
+                    <h3 class="information-cabin"> Cabaña Nro. {{ cabin.number }} </h3>
+                    <p class="information-cabin"> {{ cabin.preview }} </p>
+                    <p class="information-cabin"> Estado de Disponibilidad: {{ cabin.availability }} </p>
+                    <p class="information-cabin"> Precio: {{ cabin.price }} </p>
+                    
+                    <a href="{% url 'cabin:cabin_edit' cabin.pk %}" class="edit-cabin"> Ver Cabaña </a>
                 </article>
-    
+                
             {% endfor %}
-    
+            
         </section>
     </main>
 

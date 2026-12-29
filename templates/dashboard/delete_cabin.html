@@ -5,9 +5,9 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Eliminar Cabaña </title>
 
-<h1> ¿Quieres eliminar la Cabaña Nro. {{ cabin.number }}? </h1>
+<h1 class="remove-cabin"> ¿Quieres eliminar la Cabaña Nro. {{ cabin.number }}? </h1>
 
 <form method="POST" class="delete-cabin">
     {% csrf_token %}
-    <button type="submit" class="cabin-delete"> Eliminar Cabaña </button>
+    <button type="submit" class="delete"> Eliminar Cabaña </button>
 </form>

@@ -154,6 +154,7 @@
   margin: 0 auto;
   max-width: 450px;
   width: 100%;
+  padding: 20px;
   text-align: left;
 }
 
@@ -190,103 +191,164 @@
   text-decoration: none;
 }
 
-.cabin-create {
-  background-color: #966F33;
-  border-radius: 4px;
-  color: white;
-  padding: 10px;
-  text-decoration: none;
-}
-
-.return-cabin {
-  background-color: #966F33;
-  color: white;
-  text-decoration: none;
-}
-
-.return-dashboard {
-  color: black;
-  margin-right: 1050px;
-  position: relative;
-  top: 50px;
-  text-decoration: none;
-}
-
-.cabin-management {
+.availabilities-cabins {
   margin-top: 50px;
 }
 
-.cabin-manage {
-  background-color: white;
-  border-radius: 8px;
-  box-shadow: 0 2px 8px #343434;
-  margin: 20px;
-  padding: 10px;
-  position: relative;
-  left: 545px;
-  height: 240px;
-  width: 350px;
+.availiability-cabins {
+  font-size: 24px;
+  margin: 0 auto;
 }
 
-.cabin-description {
-  text-align: left;
-}
-
-.cabin-edit {
+.cabin-new {
+  background-color: #966F33;
   border-radius: 4px;
-  border: none;
-  margin: 50px;
-  margin-left: 575px;
+  color: white;
+  font-family: "Ancizar Serif";
+  font-size: 20px;
+  margin: 0 auto;
+  margin-top: 50px;
   padding: 10px;
+  text-decoration: none;
+}
+
+.management-cabin {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 100px;
+  max-width: 750px;
+  width: 100%;
+  padding: 20px;
+}
+
+.manage-cabin {
+  background-color: white;
+  border-radius: 4px;
+  color: black;
+  max-height: 650px;
+  height: 100%;
+  padding: 20px;
   text-align: left;
+}
+
+.information-cabin {
+  margin-left: 320px;
 }
 
 .edit-cabin {
   background-color: #966F33;
   border-radius: 4px;
   border: none;
-  margin: 20px;
-  padding: 10px;
-}
-
-.edit-cabin > a {
   color: white;
+  display: flex;
+  font-size: 18px;
+  justify-content: flex-end;
+  max-width: 105px;
+  margin-left: auto;
+  padding: 10px;
   text-decoration: none;
 }
 
-.delete-cabin {
+.dashboard-back {
+  color: black;
+  display: flex;
+  font-size: 20px;
+  justify-content: flex-start;
   margin: 30px;
+  text-decoration: none;
+}
+
+.cabin-number {
+  font-size: 28px;
+  margin: 30px auto;
+  text-align: center;
+}
+
+.cabin-edit {
+  margin: 0 auto;
+  max-width: 450px;
+  width: 100%;
+  padding: 20px;
+  text-align: left;
+}
+
+.specification-cabin {
+  font-size: 24px;
+}
+
+.cabin-manage {
+  display: flex;
+  justify-content: center;
+}
+
+.cabin-remove {
+  background-color: #966F33;
+  border-radius: 4px;
+  border: none;
+  color: white;
+  font-family: "Ancizar Serif";
+  font-size: 20px;
+  margin: 0 auto;
+  margin-bottom: 100px;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.new-cabin {
+  font-size: 28px;
+  margin: 30px;
+  text-align: center;
+}
+
+.cabin-create {
+  margin: 0 auto;
+  max-width: 320px;
+  width: 100%;
+  text-align: left;
+}
+
+.create-cabin {
+  background-color: #966F33;
+  border-radius: 4px;
+  border: none;
+  color: white;
+  display: flex;
+  font-family: "Ancizar Serif";
+  font-size: 20px;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 100px;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.remove-cabin {
+  font-size: 28px;
+  margin: 30px;
+  text-align: center;
 }
 
 .cabin-delete {
+  margin: 0 auto;
+  max-width: 180px;
+  width: 100%;
+  text-align: left;
+}
+
+.delete {
   background-color: #966F33;
   border-radius: 4px;
   border: none;
   color: white;
-  font-size: 18px;
-  margin: 20px;
-  padding: 10px;
-  text-decoration: none;
-}
-
-.cabin-delete > a {
-  color: white;
-  font-size: 18px;
-  text-decoration: none;
-}
-
-.cabin-action {
-  background-color: #966F33;
-  border-radius: 4px;
-  border: none;
+  display: flex;
+  font-family: "Ancizar Serif";
   font-size: 20px;
+  justify-content: center;
+  margin: 0 auto;
   padding: 10px;
-  text-decoration: none;
-}
-
-.cabin-action > a {
-  color: white;
-  text-decoration: none;
 }
 
 .create-reservation {
@@ -312,6 +374,7 @@
   font-size: 20px;
   justify-content: center;
   margin: 0 auto;
+  padding: 10px;
   text-decoration: none;
 }
 
@@ -326,6 +389,7 @@
   gap: 20px;
   justify-content: center;
   margin: 0 auto;
+  margin-bottom: 100px;
   max-width: 750px;
   width: 100%;
   padding: 20px;
@@ -351,6 +415,7 @@
 
 .detail-reservation {
   margin: 0 auto;
+  margin-bottom: 100px;
   max-width: 400px;
   width: 100%;
   text-align: left;

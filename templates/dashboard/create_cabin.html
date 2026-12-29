@@ -5,9 +5,9 @@
 <link rel="stylesheet" href="{% static 'css/style.css' %}">
 <title> Crear Cabaña </title>
 
-<h1> Crear Cabaña </h1>
+<h1 class="new-cabin"> Crear Cabaña </h1>
 
-<form method="POST" class="create-cabin">
+<form method="POST" class="cabin-create">
     {% csrf_token %}
     
     <!-- Create Cabin with all data -->
@@ -57,5 +57,5 @@
     </div>
     <br>
 
-    <button type="submit" class="cabin-create"> Crear Cabaña </button>
+    <button type="submit" class="create-cabin"> Crear Cabaña </button>
 </form>
