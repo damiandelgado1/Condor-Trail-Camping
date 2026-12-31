@@ -46,15 +46,16 @@
 }
 
 .edit-cabin {
+    align-self: flex-end;
     background-color: #966F33;
     border-radius: 4px;
-    border: none;
     color: white;
     display: flex;
-    font-size: 18px;
+    font-size: 20px;
     justify-content: flex-end;
-    max-width: 105px;
+    margin-top: auto;
     margin-left: auto;
+    max-width: 114px;
     padding: 10px;
     text-decoration: none;
 }
