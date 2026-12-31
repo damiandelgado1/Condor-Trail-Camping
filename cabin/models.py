@@ -9,7 +9,7 @@ class Cabin(models.Model):
     bathroom = models.IntegerField(verbose_name="Nro. de Baños")
     dining_room = models.CharField(max_length=20, verbose_name="Comedor")
     kitchen = models.CharField(max_length=20, verbose_name="Cocina")
-    availability = models.BooleanField(verbose_name="Disponibilidad de la Cabaña")
+    availability = models.CharField(max_length=20, verbose_name="Disponibilidad de la Cabaña")
     price = models.DecimalField(max_digits=4, decimal_places=2)
 
     def __str__(self):

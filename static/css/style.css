@@ -437,7 +437,7 @@
   justify-content: flex-end;
   margin-top: auto;
   margin-left: auto;
-  max-width: 82px;
+  max-width: 88px;
   padding: 10px;
   text-decoration: none;
 }
@@ -519,7 +519,7 @@ body {
 .phrase-camping {
   align-items: center;
   aspect-ratio: 16/9;
-  background-image: url("/static/img/camping.png");
+  background-image: url("/static/img/camping/camping.png");
   background-position: center;
   background-repeat: no-repeat;
   background-size: contain;

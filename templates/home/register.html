@@ -9,6 +9,7 @@
 
 <form method="POST" class="register-site">
         {% csrf_token %}
+        
         <div class="site-register">
                 <label for="form.first_name.id_for_label"> Nombre </label> <br>
                 {{ form.first_name }}
