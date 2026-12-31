@@ -31,11 +31,11 @@
         </section>
     </article>
     
-    <nav class="reservation-action">
+    <div class="reservation-action">
         {% if user.is_authenticated and not user.is_staff %}
             <a href="{% url 'reservation:create_reservation' %}" class="reservation-create"> Reservar Cabaña </a> <br>
         {% else %}
             <p class="request-login"> Inicia Sesion para Reservar la Cabaña </p>
         {% endif %}
-    </nav>
+    </div>
 </main>
